@@ -12,7 +12,7 @@
 
     <application
         android:name=".PlayerApp"
-        android:label="My Player"
+        android:label="Material Player"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         tools:targetApi="34"
