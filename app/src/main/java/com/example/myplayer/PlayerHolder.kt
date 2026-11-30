@@ -50,6 +50,7 @@ object PlayerHolder {
         val app = context.applicationContext
         settings = SettingsStore(app)
         FavoritesStore.init(app)
+        ExplicitStore.init(app)
         player = ExoPlayer.Builder(app).build()
         player.addListener(object : Player.Listener {
             override fun onAudioSessionIdChanged(audioSessionId: Int) {
