@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_tracks">Tracks</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_equalizer">Equalizer</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="library_title">Music</string>
+    <string name="mode_tracks">Tracks</string>
+    <string name="mode_playlists">Playlists</string>
+    <string name="mode_stats">Statistics</string>
+    <string name="search_label">Search by title or artist</string>
+    <string name="sort_title">Title</string>
+    <string name="sort_artist">Artist</string>
+    <string name="sort_duration">Duration</string>
+    <string name="perm_needed">Access to music is needed. Grant the permission in app settings.</string>
+    <string name="no_tracks">No tracks found. Add music to your phone and restart the app.</string>
+    <string name="nothing_found">Nothing found</string>
+
+    <string name="fav_title">Favorites</string>
+    <string name="fav_empty">Nothing here yet. Tap the heart in the player and the track will show up here.</string>
+
+    <string name="eq_title">Equalizer</string>
+    <string name="eq_unavailable">The equalizer becomes available when a track starts playing. Start any track from the list.</string>
+    <string name="eq_enabled">Equalizer enabled</string>
+    <string name="presets">Presets</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="material_you">Material You colors (Android 12+)</string>
+    <string name="glass_effect">Glass effect</string>
+    <string name="glass_transparency">Glass transparency: %1$d%%</string>
+    <string name="version">Version</string>
+    <string name="version_hint">Tap the version 7 times to open the developer panel</string>
+    <string name="dev_panel_btn">Developer panel</string>
+    <string name="dev_panel_opened">Developer panel unlocked</string>
+    <string name="settings_reset_done">Settings reset</string>
+
+    <string name="dev_title">Developer panel</string>
+    <string name="dev_device">Device</string>
+    <string name="dev_android">Android</string>
+    <string name="dev_app_version">App version</string>
+    <string name="dev_tracks_found">Tracks found</string>
+    <string name="dev_in_favorites">In favorites</string>
+    <string name="dev_marked_e">Marked E</string>
+    <string name="dev_eq">Equalizer</string>
+    <string name="dev_eq_available">available</string>
+    <string name="dev_eq_unavailable">unavailable</string>
+    <string name="dev_memory">Memory (heap)</string>
+    <string name="dev_log">Event log</string>
+    <string name="dev_log_empty">No events yet</string>
+    <string name="dev_clear_log">Clear log</string>
+    <string name="dev_clear_favorites">Clear favorites</string>
+    <string name="dev_reset_settings">Reset settings</string>
+
+    <string name="back_btn">Back</string>
+    <string name="back_arrow">‹ Back</string>
+    <string name="new_playlist">New playlist</string>
+    <string name="create">Create</string>
+    <string name="playlists_empty">No playlists yet. Create the first one above.</string>
+    <string name="delete">Delete</string>
+    <string name="track_count">Tracks: %1$d</string>
+    <string name="playlist_empty_hint">Empty. Long-press a track in Tracks and choose this playlist.</string>
+    <string name="remove_from_playlist">Remove from playlist</string>
+    <string name="add_to_playlist_title">Add to playlist</string>
+    <string name="no_playlists_add">No playlists yet. Create a new one below.</string>
+    <string name="create_and_add">Create and add</string>
+    <string name="close">Close</string>
+    <string name="add_to_playlist_btn">Add to playlist</string>
+
+    <string name="stats_loading">Loading statistics...</string>
+    <string name="stats_total">Total plays: %1$d</string>
+    <string name="stats_week">Last 7 days: %1$d</string>
+    <string name="stats_top_tracks">Top tracks, last 7 days</string>
+    <string name="stats_top_artists">Top artists, last 7 days</string>
+    <string name="stats_no_data_tracks">No data yet. Listen to something.</string>
+    <string name="stats_no_data">No data yet.</string>
+    <string name="stats_clear">Clear statistics</string>
+
+    <string name="player_nothing">Nothing playing</string>
+    <string name="btn_prev">Previous</string>
+    <string name="btn_play">Play</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_next">Next</string>
+    <string name="cd_repeat">Repeat track</string>
+    <string name="cd_shuffle">Shuffle</string>
+    <string name="cd_like">Like</string>
+    <string name="cd_share">Share</string>
+    <string name="share_chooser">Share track</string>
+    <string name="explicit_chip">E — explicit</string>
+    <string name="speed_label">Speed: %1$s×</string>
+    <string name="normal_speed">Normal speed</string>
+    <string name="up_next">Up next</string>
+    <string name="last_track">This is the last track</string>
+    <string name="shuffle_next">Next in shuffled order</string>
+    <string name="no_more_tracks">No more tracks</string>
+    <string name="sleep_off">Sleep timer off</string>
+    <string name="sleep_remaining">Stops in %1$d min</string>
+    <string name="sleep_min_btn">%1$d min</string>
+    <string name="sleep_off_btn">Off</string>
+</resources>
