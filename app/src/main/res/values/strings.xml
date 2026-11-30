@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_tracks">Треки</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_equalizer">Эквалайзер</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="library_title">Музыка</string>
+    <string name="mode_tracks">Треки</string>
+    <string name="mode_playlists">Плейлисты</string>
+    <string name="mode_stats">Статистика</string>
+    <string name="search_label">Поиск по названию или исполнителю</string>
+    <string name="sort_title">Название</string>
+    <string name="sort_artist">Исполнитель</string>
+    <string name="sort_duration">Длительность</string>
+    <string name="perm_needed">Нужен доступ к музыке. Дай разрешение в настройках приложения.</string>
+    <string name="no_tracks">Треки не найдены. Добавь музыку на телефон и перезапусти приложение.</string>
+    <string name="nothing_found">Ничего не найдено</string>
+
+    <string name="fav_title">Избранное</string>
+    <string name="fav_empty">Пока пусто. Нажми сердечко в плеере, и трек появится здесь.</string>
+
+    <string name="eq_title">Эквалайзер</string>
+    <string name="eq_unavailable">Эквалайзер станет доступен, когда начнёт играть трек. Запусти любой трек из списка.</string>
+    <string name="eq_enabled">Эквалайзер включён</string>
+    <string name="presets">Пресеты</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="theme">Тема</string>
+    <string name="theme_system">Системная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="material_you">Цвета Material You (Android 12+)</string>
+    <string name="glass_effect">Эффект стекла</string>
+    <string name="glass_transparency">Прозрачность стекла: %1$d%%</string>
+    <string name="version">Версия</string>
+    <string name="version_hint">Нажми на версию 7 раз, чтобы открыть панель разработчика</string>
+    <string name="dev_panel_btn">Панель разработчика</string>
+    <string name="dev_panel_opened">Панель разработчика открыта</string>
+    <string name="settings_reset_done">Настройки сброшены</string>
+
+    <string name="dev_title">Панель разработчика</string>
+    <string name="dev_device">Устройство</string>
+    <string name="dev_android">Android</string>
+    <string name="dev_app_version">Версия приложения</string>
+    <string name="dev_tracks_found">Треков найдено</string>
+    <string name="dev_in_favorites">В избранном</string>
+    <string name="dev_marked_e">Отмечено E</string>
+    <string name="dev_eq">Эквалайзер</string>
+    <string name="dev_eq_available">доступен</string>
+    <string name="dev_eq_unavailable">недоступен</string>
+    <string name="dev_memory">Память (heap)</string>
+    <string name="dev_log">Журнал событий</string>
+    <string name="dev_log_empty">Событий пока нет</string>
+    <string name="dev_clear_log">Очистить журнал</string>
+    <string name="dev_clear_favorites">Очистить избранное</string>
+    <string name="dev_reset_settings">Сбросить настройки</string>
+
+    <string name="back_btn">Назад</string>
+    <string name="back_arrow">‹ Назад</string>
+    <string name="new_playlist">Новый плейлист</string>
+    <string name="create">Создать</string>
+    <string name="playlists_empty">Плейлистов пока нет. Создай первый выше.</string>
+    <string name="delete">Удалить</string>
+    <string name="track_count">Треков: %1$d</string>
+    <string name="playlist_empty_hint">Пусто. Зажми трек в списке «Треки» и выбери этот плейлист.</string>
+    <string name="remove_from_playlist">Убрать из плейлиста</string>
+    <string name="add_to_playlist_title">Добавить в плейлист</string>
+    <string name="no_playlists_add">Плейлистов пока нет. Создай новый ниже.</string>
+    <string name="create_and_add">Создать и добавить</string>
+    <string name="close">Закрыть</string>
+    <string name="add_to_playlist_btn">В плейлист</string>
+
+    <string name="stats_loading">Загружаю статистику...</string>
+    <string name="stats_total">Всего прослушиваний: %1$d</string>
+    <string name="stats_week">За последние 7 дней: %1$d</string>
+    <string name="stats_top_tracks">Топ треков за 7 дней</string>
+    <string name="stats_top_artists">Топ исполнителей за 7 дней</string>
+    <string name="stats_no_data_tracks">Пока нет данных. Послушай что-нибудь.</string>
+    <string name="stats_no_data">Пока нет данных.</string>
+    <string name="stats_clear">Очистить статистику</string>
+
+    <string name="player_nothing">Ничего не играет</string>
+    <string name="btn_prev">Назад</string>
+    <string name="btn_play">Играть</string>
+    <string name="btn_pause">Пауза</string>
+    <string name="btn_next">Вперёд</string>
+    <string name="cd_repeat">Зациклить трек</string>
+    <string name="cd_shuffle">Перемешать</string>
+    <string name="cd_like">Лайк</string>
+    <string name="cd_share">Поделиться</string>
+    <string name="share_chooser">Поделиться треком</string>
+    <string name="explicit_chip">E — нецензурный</string>
+    <string name="speed_label">Скорость: %1$s×</string>
+    <string name="normal_speed">Обычная скорость</string>
+    <string name="up_next">Дальше</string>
+    <string name="last_track">Это последний трек</string>
+    <string name="shuffle_next">Следующий в перемешанном порядке</string>
+    <string name="no_more_tracks">Дальше треков нет</string>
+    <string name="sleep_off">Таймер сна выключен</string>
+    <string name="sleep_remaining">Остановится через %1$d мин</string>
+    <string name="sleep_min_btn">%1$d мин</string>
+    <string name="sleep_off_btn">Выкл</string>
+</resources>
